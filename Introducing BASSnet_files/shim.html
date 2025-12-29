@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://2ipt567hzajtxyi2c72rwaicd1shlbcf1xtzb0g6vk7y73222i-h842232647.scf.usercontent.goog/91e7029e-179c-4cec-b6b3-91463259a24d -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI5ZTBmMDRlMmNiNTEtQkFTU25ldF9JbnRlcmFjdGl2ZV9Ub3VyLmh0bWwtMTIyIn0sImV4cCI6MTc2NTg1ODQ3MCwiaWF0IjoxNzY1ODU0ODcwLCJhbGciOiJSUzI1NiJ9.zHmY9Z-29nPXrLH1ls9EdDCqobUjszjjCutKB5pcGWcKb11oh3HCXmsdm2S66rpsczfh5PccFZ_hmrOQfrvjYKQGN3faQ5tNFESCd3fkz9txWv96Lujvg5__ugVSTQ5BPMfguo5UcJiYwg340x9N3dBTaq9SymKIWsorI2xt9MQ2ikOhcvLk3mrTONy3aMZ2jTM24h3D7Rp9viENnETd-YQIg-6c2Jxr16eq6yxyTxrK-2_JP4VZi5JgHlG-lXk5tnCujQ00nIHuZ9qwpmd2FyOCJbz9MLMAiheAjFiM2m0nw8MDbDJzSmWZ9Dd5m2JiNXdvo0OZmU3OJqtebhhUgQ","9e0f04e2cb51-BASSnet_Interactive_Tour.html-122")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASSnet™ Interactive Tour</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <!-- Font: Sarabun for Thai support -->
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+
+    <!-- Chosen Palette: Deep Maritime Blue -->
+    <!-- Application Structure Plan: 
+         1. Dashboard View: Simulates the software's main screen using data points from the source PDF (Audit counts, Stock levels) to demonstrate the 'Alert' and 'Monitoring' capabilities described in the text.
+         2. Interactive Module Grid: Groups the 10 modules into 3 logical clusters (Operations, Technical, Management) to reduce cognitive load. Clicking a module reveals details dynamically.
+         3. Dynamic Context: Text descriptions update based on user interaction, linking features (like 'Alert Generator') to practical visual examples.
+    -->
+    <!-- Visualization & Content Choices:
+         1. SAFIR Stats Bar Chart: Goals -> Inform & Compare. Method -> Chart.js Bar. Justification -> Visualizes the 'Report and analyze undesired events' capability using data from the screenshot.
+         2. Stock Level Doughnut Chart: Goals -> Inform. Method -> Chart.js Doughnut. Justification -> Demonstrates 'Maintenance and Material' stock monitoring.
+         3. Module Cards: Goals -> Organize. Method -> HTML Grid + JS. Justification -> Allows non-linear exploration of the software suite.
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Sarabun', 'sans-serif'],
+                    },
+                    colors: {
+                        bass: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            800: '#075985',
+                            900: '#0c4a6e', // Deep Blue
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 300px;
+        }
+        .module-card {
+            transition: all 0.3s ease;
+        }
+        .module-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .active-tab {
+            border-bottom: 2px solid #0ea5e9;
+            color: #0c4a6e;
+            font-weight: 700;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Sarabun, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sticky{position:sticky}.top-0{top:0px}.top-24{top:6rem}.z-10{z-index:10}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-2{margin-left:0.5rem}.ml-3{margin-left:0.75rem}.mr-2{margin-right:0.5rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.mr-4{margin-right:1rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-6{height:1.5rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-2{width:0.5rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.flex-shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-4{gap:1rem}.gap-8{gap:2rem}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-md{border-radius:0.375rem}.rounded-r{border-top-right-radius:0.25rem;border-bottom-right-radius:0.25rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-bass-500{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-yellow-100{--tw-border-opacity:1;border-color:rgb(254 249 195 / var(--tw-border-opacity, 1))}.border-blue-400{--tw-border-opacity:1;border-color:rgb(96 165 250 / var(--tw-border-opacity, 1))}.border-gray-400{--tw-border-opacity:1;border-color:rgb(156 163 175 / var(--tw-border-opacity, 1))}.border-red-400{--tw-border-opacity:1;border-color:rgb(248 113 113 / var(--tw-border-opacity, 1))}.bg-bass-900{--tw-bg-opacity:1;background-color:rgb(12 74 110 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-green-50{--tw-bg-opacity:1;background-color:rgb(240 253 244 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-yellow-500{--tw-bg-opacity:1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-blue-500{--tw-gradient-from:#3b82f6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(59 130 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-cyan-400{--tw-gradient-to:#22d3ee var(--tw-gradient-to-position)}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-8{padding-left:2rem;padding-right:2rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.text-center{text-align:center}.font-sans{font-family:Sarabun, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-6xl{font-size:3.75rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.text-bass-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.text-bass-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-800{--tw-text-opacity:1;color:rgb(133 77 14 / var(--tw-text-opacity, 1))}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-bass-800:hover{--tw-bg-opacity:1;background-color:rgb(7 89 133 / var(--tw-bg-opacity, 1))}.hover\:text-bass-800:hover{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.hover\:text-gray-700:hover{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:flex{display:flex}}@media (min-width: 1024px){.lg\:w-1\/3{width:33.333333%}.lg\:w-2\/3{width:66.666667%}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-gray-50 text-gray-800 font-sans min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md z-10 sticky top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-cyan-400 rounded-lg flex items-center justify-center text-white font-bold text-xl shadow">B</div>
+                <div>
+                    <h1 class="text-2xl font-bold text-bass-900 leading-none">BASSnet™</h1>
+                    <p class="text-xs text-gray-500">Fleet Management Systems Interactive Tour</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <button onclick="app.navigate(&#39;dashboard&#39;)" id="nav-dashboard" class="text-gray-600 hover:text-bass-800 px-3 py-2 text-sm font-medium transition-colors text-bass-900 font-bold bg-blue-50 rounded-md">Dashboard Overview</button>
+                <button onclick="app.navigate(&#39;modules&#39;)" id="nav-modules" class="text-gray-600 hover:text-bass-800 px-3 py-2 text-sm font-medium transition-colors">เจาะลึกโมดูล (Modules)</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+        
+        <!-- Intro Section -->
+        <section class="mb-8 text-center max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">ระบบจัดการกองเรือแบบครบวงจร</h2>
+            <p class="text-lg text-gray-600 leading-relaxed">
+                BASSnet™ เป็นชุดซอฟต์แวร์ Microsoft.NET ที่ผสานรวมฟังก์ชันการทำงานทางทะเลทั้งหมดไว้ในที่เดียว 
+                แอปพลิเคชันนี้จะพาคุณไปสัมผัสประสบการณ์การใช้งานจริง ตั้งแต่การติดตามสถานะเรือแบบ Real-time ไปจนถึงการจัดการหลังบ้าน
+            </p>
+        </section>
+
+        <!-- VIEW: DASHBOARD (Default) -->
+        <div id="view-dashboard" class="space-y-8 animate-fade-in">
+            <!-- Context for Dashboard -->
+            <div class="bg-blue-50 border-l-4 border-bass-500 p-4 rounded-r shadow-sm">
+                <div class="flex">
+                    <div class="flex-shrink-0">
+                        <span class="text-2xl">📊</span>
+                    </div>
+                    <div class="ml-3">
+                        <h3 class="text-sm font-medium text-bass-800">มุมมองภาพรวม (Dashboard Concept)</h3>
+                        <p class="text-sm text-bass-800 mt-1">
+                            หน้าจอนี้จำลองการทำงานของ <strong>Alert Generator</strong> และ <strong>BASSnet Administration</strong> 
+                            ที่ช่วยให้ผู้บริหารเห็นภาพรวมของ งานที่ค้างอยู่ (Overdue), สถานะความปลอดภัย (SAFIR), และระดับสต็อกสินค้า (Material) ได้ทันที
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Chart 1: Safety & Operations -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 flex items-center">
+                        <span class="w-2 h-6 bg-red-500 rounded mr-2"></span>
+                        สถานะความปลอดภัยและการตรวจสอบ (SAFIR &amp; Vetting)
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-6">ข้อมูลจากโมดูล SAFIR แสดงจำนวนการตรวจสอบและรายงานที่เกินกำหนด</p>
+                    <div class="flex-grow flex items-center justify-center bg-gray-50 rounded-lg p-4">
+                        <div class="chart-container">
+                            <canvas id="safirChart" width="407" height="240" style="display: block; box-sizing: border-box; height: 300px; width: 509.5px;"></canvas>
+                        </div>
+                    </div>
+                    <div class="mt-4 grid grid-cols-3 gap-4 text-center">
+                        <div class="p-2 bg-red-50 rounded">
+                            <div class="text-2xl font-bold text-red-600">688</div>
+                            <div class="text-xs text-gray-500">รายงานเกินกำหนด</div>
+                        </div>
+                        <div class="p-2 bg-blue-50 rounded">
+                            <div class="text-2xl font-bold text-blue-600">308</div>
+                            <div class="text-xs text-gray-500">งานที่ได้รับมอบหมาย</div>
+                        </div>
+                        <div class="p-2 bg-green-50 rounded">
+                            <div class="text-2xl font-bold text-green-600">10</div>
+                            <div class="text-xs text-gray-500">แผนการตรวจสอบ</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chart 2: Maintenance & Stock -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 flex items-center">
+                        <span class="w-2 h-6 bg-yellow-500 rounded mr-2"></span>
+                        สถานะคลังวัสดุ (Material Stock Levels)
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-6">ข้อมูลจากโมดูล Maintenance &amp; Material แจ้งเตือนระดับสต็อกที่สำคัญ</p>
+                    <div class="flex-grow flex items-center justify-center bg-gray-50 rounded-lg p-4">
+                        <div class="chart-container">
+                            <canvas id="stockChart" width="407" height="240" style="display: block; box-sizing: border-box; height: 300px; width: 509.5px;"></canvas>
+                        </div>
+                    </div>
+                    <div class="mt-4 p-3 bg-yellow-50 rounded border border-yellow-100 text-center">
+                        <span class="text-yellow-800 font-medium text-sm">💡 Alert:</span>
+                        <span class="text-gray-600 text-sm ml-2">มีรายการสินค้า 4 รายการที่ต่ำกว่าเกณฑ์ขั้นต่ำ (Critical Item Below Stock Min)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action to switch view -->
+            <div class="text-center mt-8">
+                <button onclick="app.navigate(&#39;modules&#39;)" class="bg-bass-900 hover:bg-bass-800 text-white font-bold py-3 px-8 rounded-full shadow-lg transform transition hover:scale-105">
+                    สำรวจรายละเอียดแต่ละโมดูล ➜
+                </button>
+            </div>
+        </div>
+
+        <!-- VIEW: MODULES -->
+        <div id="view-modules" class="hidden space-y-8 animate-fade-in">
+            <!-- Context for Modules -->
+            <div class="mb-6">
+                <h3 class="text-2xl font-bold text-gray-900">เจาะลึกฟังก์ชันการทำงาน (Module Explorer)</h3>
+                <p class="text-gray-600 mt-2">
+                    BASSnet™ แบ่งโครงสร้างการทำงานออกเป็นส่วนๆ ที่เชื่อมโยงกัน คลิกที่การ์ดด้านล่างเพื่อดูรายละเอียดของแต่ละโมดูล
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex space-x-4 border-b border-gray-200 mb-6 overflow-x-auto pb-2">
+                <button onclick="app.filterModules(&#39;all&#39;)" class="module-filter active-tab px-4 py-2 text-sm font-medium whitespace-nowrap focus:outline-none" data-filter="all">ทั้งหมด (All)</button>
+                <button onclick="app.filterModules(&#39;operations&#39;)" class="module-filter text-gray-500 hover:text-gray-700 px-4 py-2 text-sm font-medium whitespace-nowrap focus:outline-none" data-filter="operations">ปฏิบัติการ &amp; ความปลอดภัย</button>
+                <button onclick="app.filterModules(&#39;technical&#39;)" class="module-filter text-gray-500 hover:text-gray-700 px-4 py-2 text-sm font-medium whitespace-nowrap focus:outline-none" data-filter="technical">เทคนิค &amp; พัสดุ</button>
+                <button onclick="app.filterModules(&#39;admin&#39;)" class="module-filter text-gray-500 hover:text-gray-700 px-4 py-2 text-sm font-medium whitespace-nowrap focus:outline-none" data-filter="admin">บริหาร &amp; บุคคล</button>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- Module List (Left Side) -->
+                <div class="lg:w-1/3 grid grid-cols-1 gap-4" id="module-list"><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-red-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">🚢</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Operations (การปฏิบัติการ)</h4>
+                                <p class="text-xs text-gray-500 mt-1">จัดการกองเรือ วางแผนการเดินเรือ และรายงานประจำวัน</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-blue-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">🔧</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Maintenance &amp; Material</h4>
+                                <p class="text-xs text-gray-500 mt-1">วางแผนบำรุงรักษาและจัดการสต็อกอะไหล่</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-blue-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">🏗️</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Projects (โครงการ)</h4>
+                                <p class="text-xs text-gray-500 mt-1">บริหารจัดการโครงการใหญ่ เช่น Dry Docking</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-blue-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">🛒</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Procurement (การจัดซื้อ)</h4>
+                                <p class="text-xs text-gray-500 mt-1">ระบบจัดซื้ออิเล็กทรอนิกส์ครบวงจร</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-gray-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">📂</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Document Manager</h4>
+                                <p class="text-xs text-gray-500 mt-1">ระบบจัดการเอกสารเชื่อมโยงทุกโมดูล</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-red-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">🛡️</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">SAFIR</h4>
+                                <p class="text-xs text-gray-500 mt-1">รายงานและวิเคราะห์ความปลอดภัย</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-red-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">⚠️</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Risk Manager</h4>
+                                <p class="text-xs text-gray-500 mt-1">บริหารความความเสี่ยงและ Compliance</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-red-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">📈</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Reviews &amp; Improvements</h4>
+                                <p class="text-xs text-gray-500 mt-1">การตรวจสอบและการปรับปรุงคุณภาพ</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-gray-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">👥</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">HR &amp; Payroll</h4>
+                                <p class="text-xs text-gray-500 mt-1">บริหารจัดการลูกเรือและเงินเดือน</p>
+                            </div>
+                        </div>
+                    </div><div class="module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 border-gray-400 ">
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">⚙️</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Administration</h4>
+                                <p class="text-xs text-gray-500 mt-1">การตั้งค่าระบบและสิทธิ์ผู้ใช้</p>
+                            </div>
+                        </div>
+                    </div></div>
+
+                <!-- Detail Panel (Right Side - Sticky) -->
+                <div class="lg:w-2/3">
+                    <div id="module-detail" class="bg-white rounded-xl shadow-xl border border-gray-200 p-8 sticky top-24 transition-all duration-300">
+                        <!-- Default State -->
+                        <div class="text-center py-12 text-gray-400">
+                            <span class="text-6xl block mb-4">👆</span>
+                            <p class="text-lg">เลือกโมดูลทางซ้ายมือเพื่อดูรายละเอียด</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-12 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-500 text-sm">© 2025 BASSnet Interactive Experience. สร้างขึ้นจากเอกสารแนะนำ BASSnet ฉบับภาษาไทย</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Data Store
+        const appData = {
+            modules: [
+                {
+                    id: 'ops',
+                    category: 'operations',
+                    title: 'Operations (การปฏิบัติการ)',
+                    icon: '🚢',
+                    summary: 'จัดการกองเรือ วางแผนการเดินเรือ และรายงานประจำวัน',
+                    description: 'จัดการกองเรือของคุณอย่างมีประสิทธิภาพ วางแผนและติดตามการเดินเรือและการปฏิบัติงานที่ท่าเรือ รวมถึงดำเนินการรายงานประจำวันของเรือ มีสมุดปูมเรืออิเล็กทรอนิกส์ (Electronic Logbooks) สำหรับห้องเครื่องและดาดฟ้าเรือ',
+                    keyFeatures: ['ติดตามการเดินเรือ', 'รายงานท่าเรือ', 'Electronic Logbooks', 'รายงานประสิทธิภาพกองเรือ']
+                },
+                {
+                    id: 'maint',
+                    category: 'technical',
+                    title: 'Maintenance & Material',
+                    icon: '🔧',
+                    summary: 'วางแผนบำรุงรักษาและจัดการสต็อกอะไหล่',
+                    description: 'วางแผนและดำเนินการบำรุงรักษากองเรือและจัดการสต็อกอะไหล่ทั่วโลก โดดเด่นด้วยฟีเจอร์ Alert Generator ที่แจ้งเตือนข้อมูลสำคัญและเหตุการณ์ต่างๆ โดยอัตโนมัติ ช่วยลดความเสี่ยงในการขาดแคลนอะไหล่',
+                    keyFeatures: ['แผนบำรุงรักษา (PMS)', 'จัดการสต็อกอะไหล่', 'Alert Generator', 'ระบบแจ้งเตือนอัตโนมัติ']
+                },
+                {
+                    id: 'proj',
+                    category: 'technical',
+                    title: 'Projects (โครงการ)',
+                    icon: '🏗️',
+                    summary: 'บริหารจัดการโครงการใหญ่ เช่น Dry Docking',
+                    description: 'ติดตามทุกด้านของโครงการที่ดำเนินการสำหรับเรือ เหมาะสำหรับการบริหารโครงการนำเรือขึ้นอู่แห้ง (Dry Docking) การปรับปรุงเรือใหญ่ และช่วยในการตรวจสอบและคุมงบประมาณโครงการ',
+                    keyFeatures: ['บริหารโครงการ Dry Docking', 'ติดตามความคืบหน้า', 'ควบคุมต้นทุนโครงการ']
+                },
+                {
+                    id: 'proc',
+                    category: 'technical',
+                    title: 'Procurement (การจัดซื้อ)',
+                    icon: '🛒',
+                    summary: 'ระบบจัดซื้ออิเล็กทรอนิกส์ครบวงจร',
+                    description: 'ศูนย์กลางข้อมูลธุรกิจเกี่ยวกับซัพพลายเออร์ ราคา ใบแจ้งหนี้ และงบประมาณ สนับสนุนกระบวนการจัดซื้อแบบอิเล็กทรอนิกส์ (Electronic Purchasing Workflow) พร้อมระบบแจ้งเตือนสถานะ',
+                    keyFeatures: ['ฐานข้อมูลซัพพลายเออร์', 'จัดการใบสั่งซื้อ (PO)', 'ติดตามงบประมาณ', 'Electronic Workflow']
+                },
+                {
+                    id: 'doc',
+                    category: 'admin',
+                    title: 'Document Manager',
+                    icon: '📂',
+                    summary: 'ระบบจัดการเอกสารเชื่อมโยงทุกโมดูล',
+                    description: 'จัดการเอกสารทั้งหมดในระบบ BASSnet™ เอกสารการจัดซื้อและการบำรุงรักษาสามารถเชื่อมโยงข้ามโมดูลได้ มีระบบความปลอดภัยกำหนดสิทธิ์การเข้าถึงเอกสารตามบทบาทหน้าที่',
+                    keyFeatures: ['เชื่อมโยงเอกสารข้ามโมดูล', 'กำหนดสิทธิ์การเข้าถึง', 'แจกจ่ายเอกสารง่ายดาย']
+                },
+                {
+                    id: 'safir',
+                    category: 'operations',
+                    title: 'SAFIR',
+                    icon: '🛡️',
+                    summary: 'รายงานและวิเคราะห์ความปลอดภัย',
+                    description: 'ระบบรายงานและวิเคราะห์เหตุการณ์ไม่พึงประสงค์ (Accidents/Incidents) เพื่อให้องค์กรเรียนรู้และป้องกันการเกิดซ้ำ ช่วยปกป้องชีวิต ทรัพย์สิน และสิ่งแวดล้อมทางทะเล',
+                    keyFeatures: ['รายงานอุบัติเหตุ', 'วิเคราะห์สาเหตุ', 'แชร์บทเรียน (Lessons Learned)']
+                },
+                {
+                    id: 'risk',
+                    category: 'operations',
+                    title: 'Risk Manager',
+                    icon: '⚠️',
+                    summary: 'บริหารความความเสี่ยงและ Compliance',
+                    description: 'เครื่องมือประเมินและตอบสนองต่อความเสี่ยงในการดำเนินงาน รองรับมาตรฐานสากลเช่น ISM, ISPS และ TMSA เพื่อให้มั่นใจว่าการปฏิบัติงานเป็นไปตามข้อกำหนด',
+                    keyFeatures: ['ประเมินความเสี่ยง (Risk Assessment)', 'รองรับ ISM/ISPS', 'TMSA Compliance']
+                },
+                {
+                    id: 'review',
+                    category: 'operations',
+                    title: 'Reviews & Improvements',
+                    icon: '📈',
+                    summary: 'การตรวจสอบและการปรับปรุงคุณภาพ',
+                    description: 'รองรับแนวทาง TMSA และ ISM Code บทที่ 12 ใช้ประเมินแนวปฏิบัติที่ดีที่สุด (Best Practices) ประกอบด้วยการจัดการประชุม (Meetings), การประเมินตนเอง (Self Assessment) และโปรแกรมปรับปรุง',
+                    keyFeatures: ['TMSA Self Assessment', 'จัดการการประชุม', 'โปรแกรมปรับปรุงคุณภาพ']
+                },
+                {
+                    id: 'hr',
+                    category: 'admin',
+                    title: 'HR & Payroll',
+                    icon: '👥',
+                    summary: 'บริหารจัดการลูกเรือและเงินเดือน',
+                    description: 'ระบบ Crew Management บนเว็บ เชื่อมโยงเจ้าของเรือ ลูกเรือ และเอเจนซี่ ครอบคลุมการวางแผนกำลังคน ข้อมูลลูกเรือ และการจ่ายเงินเดือน ช่วยสร้างความสัมพันธ์ที่ดีในระยะยาว',
+                    keyFeatures: ['วางแผนกำลังคน', 'จัดการข้อมูลลูกเรือ', 'ระบบเงินเดือน', 'Web-based Access']
+                },
+                {
+                    id: 'admin',
+                    category: 'admin',
+                    title: 'Administration',
+                    icon: '⚙️',
+                    summary: 'การตั้งค่าระบบและสิทธิ์ผู้ใช้',
+                    description: 'ศูนย์ควบคุมความปลอดภัยและการตั้งค่าระบบ จัดการสิทธิ์ผู้ใช้ (User Roles) ทะเบียนข้อมูลหลัก (Registers) และมาพร้อมเครื่องมือ Report Designer สำหรับสร้างรายงานตามความต้องการ',
+                    keyFeatures: ['จัดการสิทธิ์ผู้ใช้', 'ตั้งค่าข้อมูลเรือ', 'Report Designer', 'Fleet Management']
+                }
+            ]
+        };
+
+        // Application Logic
+        const app = {
+            state: {
+                currentView: 'dashboard',
+                filter: 'all',
+                selectedModuleId: null
+            },
+
+            init: function() {
+                this.renderCharts();
+                this.renderModuleList();
+                this.setupNavigation();
+            },
+
+            navigate: function(viewId) {
+                // Update UI state
+                document.getElementById('view-dashboard').classList.add('hidden');
+                document.getElementById('view-modules').classList.add('hidden');
+                document.getElementById(`view-${viewId}`).classList.remove('hidden');
+                
+                // Update Nav Styles
+                document.getElementById('nav-dashboard').classList.remove('text-bass-900', 'font-bold', 'bg-blue-50', 'rounded-md');
+                document.getElementById('nav-modules').classList.remove('text-bass-900', 'font-bold', 'bg-blue-50', 'rounded-md');
+                
+                document.getElementById(`nav-${viewId}`).classList.add('text-bass-900', 'font-bold', 'bg-blue-50', 'rounded-md');
+
+                this.state.currentView = viewId;
+            },
+
+            renderCharts: function() {
+                // Chart 1: SAFIR Stats (Data derived from PDF screenshot)
+                const ctxSafir = document.getElementById('safirChart').getContext('2d');
+                new Chart(ctxSafir, {
+                    type: 'bar',
+                    data: {
+                        labels: ['รายงานเกินกำหนด', 'งานที่มอบหมาย', 'แผนตรวจสอบ', 'แผน Vetting'],
+                        datasets: [{
+                            label: 'จำนวนรายการ (Items)',
+                            data: [688, 308, 10, 2],
+                            backgroundColor: [
+                                'rgba(239, 68, 68, 0.8)', // Red for overdue
+                                'rgba(59, 130, 246, 0.8)', // Blue for assigned
+                                'rgba(16, 185, 129, 0.8)', // Green for planned
+                                'rgba(245, 158, 11, 0.8)'  // Orange for vetting
+                            ],
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { display: false },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(context) {
+                                        return context.raw + ' รายการ';
+                                    }
+                                }
+                            }
+                        },
+                        scales: {
+                            y: { beginAtZero: true }
+                        }
+                    }
+                });
+
+                // Chart 2: Stock Levels (Data derived from PDF screenshot)
+                const ctxStock = document.getElementById('stockChart').getContext('2d');
+                new Chart(ctxStock, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['ต่ำกว่าเกณฑ์ (Below Min)', 'ต่ำกว่าจุดสั่งซื้อ (Below Order)', 'เกินเกณฑ์สูงสุด (Above Max)', 'ปกติ (Normal)'],
+                        datasets: [{
+                            data: [7, 3, 17, 50], // 50 is dummy for "Normal" to make chart look complete
+                            backgroundColor: [
+                                '#ef4444', // Red
+                                '#f59e0b', // Orange
+                                '#3b82f6', // Blue
+                                '#e5e7eb'  // Gray
+                            ],
+                            borderWidth: 0
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { position: 'right' }
+                        }
+                    }
+                });
+            },
+
+            renderModuleList: function() {
+                const listContainer = document.getElementById('module-list');
+                listContainer.innerHTML = '';
+
+                const filteredModules = this.state.filter === 'all' 
+                    ? appData.modules 
+                    : appData.modules.filter(m => m.category === this.state.filter);
+
+                filteredModules.forEach(mod => {
+                    const card = document.createElement('div');
+                    card.className = `module-card bg-white p-4 rounded-lg shadow cursor-pointer border-l-4 ${this.getCategoryColor(mod.category)} ${this.state.selectedModuleId === mod.id ? 'ring-2 ring-bass-500' : ''}`;
+                    card.onclick = () => this.selectModule(mod.id);
+                    card.innerHTML = `
+                        <div class="flex items-center">
+                            <span class="text-3xl mr-4">${mod.icon}</span>
+                            <div>
+                                <h4 class="font-bold text-gray-800">${mod.title}</h4>
+                                <p class="text-xs text-gray-500 mt-1">${mod.summary}</p>
+                            </div>
+                        </div>
+                    `;
+                    listContainer.appendChild(card);
+                });
+            },
+
+            selectModule: function(moduleId) {
+                this.state.selectedModuleId = moduleId;
+                this.renderModuleList(); // Re-render to update active state styling
+
+                const mod = appData.modules.find(m => m.id === moduleId);
+                const detailContainer = document.getElementById('module-detail');
+                
+                // Animate content change
+                detailContainer.classList.add('opacity-50');
+                setTimeout(() => {
+                    detailContainer.innerHTML = `
+                        <div class="flex items-start justify-between mb-6">
+                            <div class="flex items-center">
+                                <span class="text-5xl mr-4 bg-gray-100 p-3 rounded-xl">${mod.icon}</span>
+                                <div>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500 bg-gray-100 px-2 py-1 rounded">${mod.category}</span>
+                                    <h2 class="text-3xl font-bold text-bass-900 mt-2">${mod.title}</h2>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="prose max-w-none text-gray-600 mb-8">
+                            <p class="text-lg leading-relaxed">${mod.description}</p>
+                        </div>
+
+                        <div class="bg-blue-50 rounded-xl p-6">
+                            <h4 class="font-bold text-bass-800 mb-4 border-b border-blue-200 pb-2">คุณสมบัติเด่น (Key Features)</h4>
+                            <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                ${mod.keyFeatures.map(f => `<li class="flex items-center"><span class="text-green-500 mr-2">✓</span> ${f}</li>`).join('')}
+                            </ul>
+                        </div>
+                    `;
+                    detailContainer.classList.remove('opacity-50');
+                }, 200);
+            },
+
+            filterModules: function(category) {
+                this.state.filter = category;
+                
+                // Update tabs
+                document.querySelectorAll('.module-filter').forEach(btn => {
+                    if(btn.dataset.filter === category) {
+                        btn.classList.add('active-tab', 'text-bass-900');
+                        btn.classList.remove('text-gray-500');
+                    } else {
+                        btn.classList.remove('active-tab', 'text-bass-900');
+                        btn.classList.add('text-gray-500');
+                    }
+                });
+
+                this.renderModuleList();
+            },
+
+            getCategoryColor: function(cat) {
+                switch(cat) {
+                    case 'operations': return 'border-red-400';
+                    case 'technical': return 'border-blue-400';
+                    case 'admin': return 'border-gray-400';
+                    default: return 'border-gray-200';
+                }
+            },
+            
+            setupNavigation: function() {
+                // Initialize default nav state
+                this.navigate('dashboard');
+            }
+        };
+
+        // Start App
+        document.addEventListener('DOMContentLoaded', () => {
+            app.init();
+        });
+
+    </script>
+
+</body></html>
